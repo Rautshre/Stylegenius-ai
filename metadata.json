@@ -1,0 +1,8 @@
+
+{
+  "name": "StyleGenius AI",
+  "description": "An AI-powered fashion consultant that analyzes your body type and suggests perfectly tailored outfits for any event, even visualizing the result.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
